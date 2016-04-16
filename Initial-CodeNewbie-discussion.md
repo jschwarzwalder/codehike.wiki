@@ -1,5 +1,5 @@
 
-**genericallyloud **:  
+**genericallyloud**:  
 so I just had an interesting thought that I thought might be useful for people, not sure if someone has done this before there’s a lot of online courses and bootcamps and blogs etc. lots of places of getting information and learning lots of resources for self learners but something I haven’t really seen out there is something resembling a larger scale “curriculum” or roadmap to tie things together obviously there isn’t only one path
 
 **kennethlove**: 
